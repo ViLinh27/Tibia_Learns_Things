@@ -42,3 +42,11 @@ st.subheader("6. Art market prep web app")
 st.write("This is currently going through a work in progress. The goal of this app is to help people who participate in art markets and craft markets to plan " \
 "their events better. This applies to both vendors and event organizers. There are sections to organize vendors on whether they are approved to markets an artist has" \
 " applied to. I have bugs in it at the moment so this will be a process to get rid of them...")
+
+st.subheader("7. Tarot reading / journaling web app")
+st.write("This original concept is from my sister Anh, who introduced me to an app she uses called Cute Tarot by a web developer Diana Lopez." \
+" There are some issues with the app we hope to address in this collaborative effort. The goal of this app projet is similar to Cute Tarot. " \
+"It will allow the user to do simple tarot readings (the one card and three card spread) and record their readings. Like Cute Tarot, Anh and I hope to include " \
+"a reference guide for the meanings of the cards (and readings). There will ideally be three pages: The readings, the record and the reference. " \
+"To address some negative reviews on Cute Tarot, we hope to include reversed cards in the readings for a more complete experience with the cards." \
+"As this project will be a collaborative effort with my sister, we will share the github repo accordingly.")
