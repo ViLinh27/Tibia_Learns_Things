@@ -31,6 +31,13 @@ st.write("by Paul Scherz and Dr. Simon Monk")
 st.write("Has a path to learn visual map included. Lots of topics covered. " \
 "There's a kid's version titled \"Practical Electronics for Tomorrow's Inventors\" too." \
 "The writing is easy enough to understand. Looks very project based when it comes to learning path in the book which is cool.")
+
+st.subheader("5. Printed Circuits Handbook")
+st.write("Third Edition by Clyde F. Coombs, Jr.")
+st.write("Featuring Surface Mount Technology")
+st.write("This reference book is from the late 80s. It's organized by jobs so has" \
+" a section for PCB design in engineering (there are 7 job specific chapters). " \
+"Looks like it goes into fair depth.")
 st.divider()
 
 st.header("Game Design")

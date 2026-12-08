@@ -22,6 +22,30 @@ st.markdown("""
  * [reddit thread where people review it](https://www.reddit.com/r/ElectricalEngineering/comments/1whpwhi/ive_been_seeing_way_too_many_ads_on_ohmie_what_do/)
     * People seem to agree it's good for beginners
 """)
+
+st.subheader("3.Electronics 101 web app")
+st.markdown("""
+    * [electronics 101-six](https://electronics-101-six.vercel.app/)
+    * Circuit simulator that includes a lesson pathway for beginners to electronics.
+        * 3d modeled circuit components so feels more immersive than tinkerkad.
+    * Caveat to consider: This was found on an instagram account that had clear AI slop use. This doesn't mean that the resources put out are 
+            all vibe coded, but be weary of potential security issues.
+            """)
+st.subheader("4. Robotics Lab web app")
+st.markdown("""
+    * [Robotics Lab](https://robotics-lab-app.vercel.app/#uno)
+    *  Seems to focus more Arduino 
+    * Also has lessons, with quizes, also has 3d modeled circuits
+    * Caveat to consider: Same as Number 3.
+""") 
+
+st.subheader("5. Learn ESP32 web app")
+st.markdown("""
+    * [Learn ESP32](https://learn-esp32.vercel.app/)
+    * Focuses on ESP32 microcontroller, includes lessons and quizes with 3d modeld circuit components.
+    * Caveat to consider: Same as Number 3.
+""")
+
 st.divider()
 
 st.header("Game Design")
@@ -60,5 +84,8 @@ st.markdown("""
  * could help with documentation
  * gamifies markdown learning
 """)
-
+st.subheader("2. Well Structured Queries")
+st.markdown("""
+    * []()
+""")
 st.divider()
