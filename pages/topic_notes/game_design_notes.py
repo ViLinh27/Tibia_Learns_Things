@@ -4,20 +4,32 @@ st.title("Game Design Notes")
 
 st.header("Table of Contents")
 
-md_path_01 = "pages/topic_notes/markdown/001_gameDesignersHandbook.md"
+md_path_01 = "pages/topic_notes/markdown/gamedesign/001_gameDesignersHandbook.md"
 handbook01 = read_markdown_file(md_path_01)
 
-md_path_02 = "pages/topic_notes/markdown/002_choiceOfGames.md"
+md_path_02 = "pages/topic_notes/markdown/gamedesign/002_choiceOfGames.md"
 cog = read_markdown_file(md_path_02)
 
+
+md_path_03 = "pages/topic_notes/markdown/gamedesign/003_choiceOfGames2.md"
+cog2 = read_markdown_file(md_path_03)
 display_page = ""
 
 if st.button("1: Game Designer's Handbook Series- Book 01 Part 1: Definitions"):
     display_page = handbook01
 if st.button("2: Choice Of Games 1- What is ChoiceScript"):
     display_page = cog
+if st.button("3: Choice of Games 2- Basic Commands to Consider"):
+    display_page = cog2
 
 st.markdown(display_page, unsafe_allow_html=True)
 
 if st.button("Close Notes"):
     display_page = ""
+
+st.space()
+
+st.subheader("Some Non-academic reading that still had useful info")
+st.link_button("Reddit discussion about game loops in visual novels","https://www.reddit.com/r/vndevs/comments/fe8gy1/what_are_the_primary_and_secondary_gameplay_loops/")
+st.link_button("Blog about patterns in choose your own adventure games", "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/")
+st.link_button("Book about the programming of games","https://gameprogrammingpatterns.com/game-loop.html")
