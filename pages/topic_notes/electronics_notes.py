@@ -8,13 +8,13 @@ st.write("Click on any part of the table of contents below to open up a topic to
 
 st.header("Table of Contents")
 
-md_path_01 ="pages/topic_notes/markdown/1_useful_links.md"
+md_path_01 ="pages/topic_notes/markdown/electronics/1_useful_links.md"
 useful_links = read_markdown_file(md_path_01)
 
-md_path_02 = "pages/topic_notes/markdown/2_electronics_self_teaching.md"
+md_path_02 = "pages/topic_notes/markdown/electronics/2_electronics_self_teaching.md"
 electronics_self_teaching = read_markdown_file(md_path_02)
 
-md_path_03 = "pages/topic_notes/markdown/3_electronics_self_teaching-chp01.md"
+md_path_03 = "pages/topic_notes/markdown/electronics/3_electronics_self_teaching-chp01.md"
 electronics_self_teaching_01 = read_markdown_file(md_path_03)
 
 display_page = ""
