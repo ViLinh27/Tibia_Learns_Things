@@ -2,35 +2,40 @@
 
 - This is a text based adventure game using an original story of mine
 
-## The story
-
-- You play as the children of the underworld's ruler, specifically the older brother in the sibling pair. The setting is heavily inspired by Greco-Roman myth but other mythologies do have their influence in here.
-- Your goal is to escape the underworld kingdom of Krun (your father) with your little sister and make your way to the mortal plane. Once there, your job is to find your cousin Alva. He will help you build a life among mortals.
-
-### Character goals
-
-- René
-  - get out of the underworld
-  - build new life in mortal world away from Ruha and Krun
-  - protect Péronne from Ruha
-- Péronne
-  - get outof the underworld
-- Krun
-  - find René and Péronne
-- Ruha
-  - find out why [ ] is keeping René and Péronne 's whereabouts secret from her
-
 ## The gameplay
 
 - Since this is text based, the gameplay is primarily based in choices.
 - Stats could affect what choices are made but that will depend on the fleshed out story.
 
+## The story
+
+- You play as the children of the underworld's ruler, specifically the older brother in the sibling pair. The setting is heavily inspired by Greco-Roman myth but other mythologies do have their influence in here.
+- Your goal is to escape Ashavan with your little sister and make your way to the mortal plane. Once there, your job is to find your cousin Alva. He will help you build a life among mortals.
+
+### Character goals
+
+- René
+  - get out of Ashavan
+  - build new life in mortal world away from Ruha and Krun
+  - protect Péronne from Ruha
+- Péronne
+  - get outof the Ashavan
+- Krun
+  - find René and Péronne
+- Ruha
+  - find out why Elegua is keeping René and Péronne 's whereabouts secret from her
+
 ## What I apply from the reference material.
 
-### The book
+### Gameplay loops
 
-- What are some of the main game loops in a text based game like this?
-  - Get out of the underworld
+- primary narrative loop
+
+### Player goal
+
+### Opposition/ Challenge
+
+### Branching Pattern
 
 ## How will I build this game
 

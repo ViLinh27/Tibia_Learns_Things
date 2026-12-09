@@ -114,7 +114,7 @@
   - Game desdign is about MAINTAINING SYSTEMS and ensuring success
   - In game design there are 2 categories of systems:
     - FRONTEND
-      - Player needs to get ehser
+      - Player needs to get system
       - Used by player
     - BACKEND
       - Behind the scenes
@@ -178,4 +178,25 @@
     - focus on game vision set by creative director
     - gampelay vision owned by game design team
 - **Game Vision**
-  -
+  - Game vision: HIGH-LEVEL vision of overall game
+    - this means broad concept that inspires mental image of what game will be like
+    - clear, concise and easily understood by team
+
+##### Vision Statement
+
+- hilight experience and key differentiator as quickly and cleanly as possible
+  - uses references everyone will get
+- not an elevator pitch!!
+  - elevator pitch is for sales
+  - vision statement is like a guide for the rest of the team
+
+##### Game Pillars
+
+- high level concepts that hilight major areas of focus game is based on
+- how do pillars come together to make cohesive game
+- Spinter Cell: Blacklist^2 (ex):
+  - Pillars:
+    - Sam
+    - Killing Ballet
+    - Strategic mission interface
+- pillars should be useful to every discipline

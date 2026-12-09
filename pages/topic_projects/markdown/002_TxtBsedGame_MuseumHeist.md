@@ -1,6 +1,13 @@
 # I don't get payed enough for this
 
+- a text based game with an original story
+
 ## The gamplay
+
+### Story
+
+- You work at the local metropolitan museum. You are on closing shift. You hear a noise that doesn't sound normal because it's just you and the on duty night guard left.
+- You can either go home or investigate.
 
 ## what i apply from the reference material
 
