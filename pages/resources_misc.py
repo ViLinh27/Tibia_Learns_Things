@@ -46,6 +46,13 @@ st.markdown("""
     * Caveat to consider: Same as Number 3.
 """)
 
+st.subheader("6. Fix anything with ifixit.com")
+st.markdown("""
+    * Looks like a community led effort for the right to repair
+    * provides instructions for repair from everything from cars to phones, which is cool.
+    * [how to fix phones](https://www.ifixit.com/Device/Phone)
+""")
+
 st.divider()
 
 st.header("Game Design")
@@ -86,6 +93,18 @@ st.markdown("""
 """)
 st.subheader("2. Well Structured Queries")
 st.markdown("""
-    * []()
+    * [Learn SQL here](https://well-structured-queries.vercel.app/app-db/1)
+    * looks like you can learn SQL from step 1 here
+    * i could probably use this for review.
+    * Looks like you have to go in order from the beginning
+    * Caveat to consider: This was found on an instagram account that had clear AI slop use. This doesn't mean that the resources put out are 
+            all vibe coded, but be weary of potential security issues.
+""")
+
+st.subheader("3. Designed To Scale")
+st.markdown("""
+    * [Learn System Design](https://designed-to-scale.vercel.app/#/)
+    * Caveat to consider: This was found on an instagram account that had clear AI slop use. This doesn't mean that the resources put out are 
+            all vibe coded, but be weary of potential security issues.      
 """)
 st.divider()
