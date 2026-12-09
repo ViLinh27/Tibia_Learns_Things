@@ -182,21 +182,26 @@
     - this means broad concept that inspires mental image of what game will be like
     - clear, concise and easily understood by team
 
-##### Vision Statement
+- ##### Vision Statement
+  - hilight experience and key differentiator as quickly and cleanly as possible
+    - uses references everyone will get
+  - not an elevator pitch!!
+    - elevator pitch is for sales
+    - vision statement is like a guide for the rest of the team
 
-- hilight experience and key differentiator as quickly and cleanly as possible
-  - uses references everyone will get
-- not an elevator pitch!!
-  - elevator pitch is for sales
-  - vision statement is like a guide for the rest of the team
+- ##### Game Pillars
+  - high level concepts that hilight major areas of focus game is based on
+  - how do pillars come together to make cohesive game
+  - Spinter Cell: Blacklist^2 (ex):
+    - Pillars:
+      - Sam
+      - Killing Ballet
+      - Strategic mission interface
+  - **pillars should be useful to every discipline**
+  - **don't go too broad or generic**
+  - **think mood, world, and experience**
 
-##### Game Pillars
-
-- high level concepts that hilight major areas of focus game is based on
-- how do pillars come together to make cohesive game
-- Spinter Cell: Blacklist^2 (ex):
-  - Pillars:
-    - Sam
-    - Killing Ballet
-    - Strategic mission interface
-- pillars should be useful to every discipline
+- ##### Game Goals
+  - individual challenges like hitting specific markets
+  - a bit easier to change during development than are pillars or the vision statement
+- **Bringing the Game Vision Together**
