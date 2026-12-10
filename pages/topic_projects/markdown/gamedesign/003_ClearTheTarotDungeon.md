@@ -20,7 +20,7 @@
   - SHuffle the dungeon monster deck and eal out four columns face down with three cards in each column.
   - Flip top most card of each column to reveal first set of monsters.
   - Shuffle power deck and place it face down in front you
-- #### Gameplay loop
+- #### Gameplay loop (primary)
   - Draw => Attack => Kill => Draw
 - You draw three cards from the power deck for a hand.
   - Each monster has a point value
@@ -52,6 +52,23 @@
 - The challenge is to figure out how to use the major arcana in the game design.
 - I'll start out in python for a text based game to see how the idea is playable.
   - if successful, I'll make a visual version of this idea.
+
+### Game Design Concepts to take away from this
+
+- adding rules to an existing game means I can analyze how this game was designed without needing to start from scratch.
+
+#### Secondary Gameplay loops
+
+- When attacking
+  - Draw => add up number => Draw
+
+#### Player goal
+
+- Defeat all the monsters in the dungeon
+
+#### Opposition/ Challenge to player goal
+
+- chance that cards drawn won't be enough to defeat a monster
 
 ---
 
