@@ -23,6 +23,8 @@ ardProj4 = read_markdown_file(md_path_05)
 md_path_06 = "pages/topic_projects/markdown/electronics/6_ArduinoProjectHandbook_p05.md"
 ardProj5 = read_markdown_file(md_path_06)
 
+md_path_07 = "pages/topic_projects/markdown/electronics/7_musicplayerDisplayTutorial.md"
+
 display_page = ""
 
 if st.button("1: Arduino Project Handbook Volume 1- Project 0"):
@@ -37,6 +39,8 @@ if st.button("5: Arduino Project Handbook Volume 5- Project 4"):
     display_page = ardProj4
 if st.button("6: Arduino Project Handbook Volume 1- Project 5"):
     display_page = ardProj5
+if st.button("7: Music Play Pal by inovitek_3d tutorial"):
+    display_page = read_markdown_file(md_path_07)
 
 st.markdown(display_page, unsafe_allow_html = True)
 
