@@ -122,6 +122,27 @@
   - I'm trying to see if i need to make a mechanic where player can come back to this dungeon while adding the unsuccessful cards to the damage bar
     - I probably need to move the checker to it's own method in case recursion is needed
 - I forgot to clear the damage bar after quitting or losing because replaying doesn't work (I have too many cards in the damage bar).
+- ##### Tactical retreat
+  - I'm trying to implement a way to leave a dungeon so i can come back to it but have encountered a bug when trying to play (consider that it's been a few weeks since I've touched this project).
+    - It does play a round up to a point where I don't have a trigger card that helps defeat a monster.
+  - This is the bug:
+    ```
+      Traceback (most recent call last):
+    File "/Users/vi-linhnguyen/python_miniprojects/clearTheTarotDungeon/main.py", line 9, in <module>
+    start_screen.startScreen(start_screen.username)
+    File "/Users/vi-linhnguyen/python_miniprojects/clearTheTarotDungeon/start_screen.py", line 15, in startScreen
+    play.play_game(un, deck)
+    File "/Users/vi-linhnguyen/python_miniprojects/clearTheTarotDungeon/varation1/play.py", line 23, in play_game
+    attack_round(deck, monster_worth, drawn_monster, un)#fix deck var here
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/Users/vi-linhnguyen/python_miniprojects/clearTheTarotDungeon/varation1/play.py", line 77, in attack_round
+    tactical_retreat.retreatDungeon(un,deck, attack_card1,attack_card2,attack_card3)
+    File "/Users/vi-linhnguyen/python_miniprojects/clearTheTarotDungeon/varation1/tactical_retreat.py", line 7, in retreatDungeon
+    discarddamage.damage_bar(attack_card1)
+    ```
+
+    - The first line of the traceback mentions this line from main.py: `start_screen.startScreen(start_screen.username)`
+    - The decond line of traceback mentions this line in start_scree.py: `play.play_game(un, deck)` which is inside this if statement: `if userinput == "play":`
 
 ---
 
