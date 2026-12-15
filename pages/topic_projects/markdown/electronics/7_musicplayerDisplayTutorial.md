@@ -69,7 +69,7 @@
 
 ### what it works with
 
-- ## anything that shows up in windows media popup: spotify, youtube and other sites in browser.
+- anything that shows up in windows media popup: spotify, youtube and other sites in browser.
 
 ### things needed
 
@@ -90,7 +90,7 @@
 
 ## Buiding the music pal
 
-1. Print the case
+### 1. Print the case
 
 - 3 pieces
   - base
@@ -99,12 +99,99 @@
   - front frame
 - **<u>I haven't printed my pieces yet</u>**
 
-2. Put it together ( the board and 3d printed pieces)
-3. FLash the firmware (one time)
+### 2. Put it together ( the board and 3d printed pieces)
+
+### 3. FLash the firmware (one time)
 
 - you only need to do it once
   1. download `now-playing-slab.bin` from Files & downloads section on page
   2. Plug the board into the PC (with cable)
   - NowPlaying.exe can't run yet becauise only one program can talk to the board at a time
   3. in browser, open the espressif web flasher
-  4.
+     4.click on the USBJTAG when everything is plugged in and a pop up shows up. THis makes sure the board
+  4. IIf the log says `Chip is ESP32-C6` then the connection is there
+  5. change flash address from `0x1000` to `0x0`.
+  - this file is full image( booloader and app)
+  7. choose `now-playing-slab.bin` file and click `Program`
+  - board will retstart by itself
+  8. Click `Disconnect`/ close tab
+  - browser keeps port open until this is done
+
+#### How to tell firmware is running?
+
+- Screen should say `Start the PC app and keep USB plugged in`
+
+#### Troubleshooting
+
+- COnnect fails or no port shows up
+  - try another cable
+  - If cable doesn't work
+    - hold BOOT
+    - tap RESET
+    - let go of BOOT
+    - click Connect again
+- Programming stops partway?
+  - Set `Baudrate` to `115200`, then `Connect` and `Program` again
+
+### 4. Install the Windows App
+
+1. Download `NowPlaying-windows.zip`
+
+- Mind the warnings that my show up
+
+2. `Extract All`
+3. Move the exe file somwehre it can stay like Documents.
+
+- It'll start from that spot so it's a bad idea to leave it in downloads
+
+4. double click the exe file
+5. Windows will maybe show `Windows protected your pc` box since this app is not code-signed
+
+- run it anyway since this is for a dummy project
+
+### 5. Check if it's connected
+
+- click the `^` arrow next to clock to find vinyl record icon. Hover over it to see the song it's sending to slab
+- right click icon for its menu
+  - start with windows
+  - open log
+  - quit
+- the app finds COM port by itself and reconnects if you unplug the board
+
+### 6. Press play
+
+- BOOT button on board is remote
+  - 1 click: play/pause
+  - 2 clicks: next track
+  - 3 clicks: previous track
+  - hold 1 s: rotate screen (portrait/ landscape)
+  - hold 2 sec: switch between spinning record and animation
+
+---
+
+## Common troubleshooting
+
+- ### screen stays black after flashing
+- ### You see "Start the PC app and keep USB plugged in"
+- ### flasher says port is busy/ app can't find board
+- ### log says slab has older firmware
+- ### accented letters look plain
+
+---
+
+## Extra tinkering options
+
+- slab takes test5 commands over USB
+
+1. `help`
+2. `status`
+3. `rotate`
+4. `speed 4` up to `speed 33`
+5. `style disc`, `style anim`, `style cover`
+
+---
+
+## What do I think of this project?
+
+- The main trouble I had was getting used to the Serial monitor and working with an actual board alongside the arduino IDE. I only ever fiddled with it online before
+- Overall a good project to help get used to the arduino IDE even if there's no code to work with.
