@@ -33,7 +33,7 @@
 - Start with 1st query
   - Need to process CSV file and calculate sum of all amounts
   - this doesn't need to be complex
-- KISS (Keep it short and sweet)
+- <u>KISS (Keep it short and sweet)</u>
   - One single class is fine for just 1 query like in figure 2-1 on p 7.
 - Exceptions won't need to be worried about until ch 3
   - what if file doesn't exist
@@ -41,9 +41,9 @@
 
 ### --- Consider the Following ---
 
-Not everyone separates their values by commas. They'll use different delimiters.
-
-### --- Consider the Following ---
+- Not everyone separates their values by commas. They'll use different delimiters.
+  - some people use tabs or semicolons
+  - here, assume commas for simplicity
 
 ## Book Code
 
@@ -51,7 +51,7 @@ Not everyone separates their values by commas. They'll use different delimiters.
 
 #### Solve for the first query: What is the total profit and loss from a list of bank statements?
 
-Figure 2-1 on p7
+- Figure 2-1 on p7: Calculating the sum of all statements
 
 ```
 public class BankTransactionAnalyzerSimple{
@@ -169,7 +169,7 @@ public class BankTransactionAnalyzerSimple{
 
 Since we're staying simple for now. Let's just copy and paste the code from before and replace the logic so it selects given month.
 
-Figure 2-1
+- Figure 2-2: Calculating the sum of Janurary statements
 
 ```
         final Path path = Paths.get(RESOURCES);
@@ -230,7 +230,7 @@ It works just as the first query program does because we just copied and pasted 
 
 ### final Variables
 
-- `final` keyword basically means variable can't be reassigned.
+- `final` keyword basically means variable **can't be reassigned**.
   - don't need to use it all the time because it has pros and cons vs not using it
 - helps mark what changes in life cycle of program vs what doesn't change
 - Little use of final these days since `var` got introduced in java 10
@@ -239,13 +239,13 @@ It works just as the first query program does because we just copied and pasted 
 
 #### Consider:
 
-- You could have `final` field that refers to object with <u>mutable</u> state, so keyword doesn't guarantee immutability of objectg
+- You could have `final` field that refers to object with **<u>mutable</u>** state, so keyword doesn't guarantee immutability of objectg
 
 ## Code Maintainability and Anti-Patterns
 
 - Think about copy and paste approach in Figure 2-2. Not the most maintainable
-- Things to thinka bout maintainability (wish list of peroperties about code you write):
-  - It should be simple to lcoate code responsible for some specific feature
+- Things to think about maintainability (wish list of properties about code you write):
+  - It should be simple to locate code responsible for some specific feature
   - It should be simple to udnerstand what code does
   - It should be simple to <u>add</u> or <u>remove</u> new feature
   - It should provide good <u>**encapsulation**</u>
@@ -262,3 +262,80 @@ It works just as the first query program does because we just copied and pasted 
   - CAn also be hard becuase changing something specific is made harder to find becuase where does that feature exist in teh God class
 
 ### Code Duplication
+
+- what ifs that make the current code (ex 2-2) too brittle to work with
+  - what if we're working with JSON
+  - what if we need ;more than one format
+- KISS principle cannot be abused
+  - break down problem in software into sub problems
+  - ensure code is easy to udnerstand and maintain: because new people could show up to your code to fix new problems
+
+#### Consider the following
+
+- Don't repeat yourself (DRY)
+  - when you reduce repitition in code: you won't need to fix multiple places in your code when fixing logic
+
+## Single Responbsibility Principle
+
+- think of SRP like so:
+  - class has responsibility over SINGLE functionality
+  - only one SINGLE reason for class to change
+- if one class has one funcitionality, then bugs in this functionality won't affect other places (in theory)
+
+### how to apply SRP to 2-2?
+
+#### breaking down functionality in code:
+
+1. reading input
+2. parsing input in given format
+3. processing result
+4. reporting summary of result
+
+- in this chapter we're gonna extra the CSV parser into a separate class from the bank statement analyzer
+
+- <u>Example 2-3</u>: Extracting the parsing logic in separate class
+
+```
+public class BankSTatementCSVParser{
+    private static final DateTimeFormatter DATE_PATTERN = DateTimeFormatter.ofPattern("dd-MM-yyyy");
+
+    private BankTransaction parseFromCSV(final String line){
+      final String[] columns = line.split(",");
+
+      final LocalDate date = LocalDate.parse(columns[0], DATE_PATTERN);
+
+      final double amount = Double.parseDouble(columns[1]);
+
+      final String description = columns[2];
+
+      return new BankTransaction(date, amount, description);
+    }
+
+    public List<BankTransaction> parseLinesFromCSV(final List<String> lines){
+      final List<BankTransaction> bankTransactions = new ArrayList<>();
+      for(final String line: lines){
+        bankTransactions.add(parseFromCSV(line));
+      }
+      return bankTransactions;
+    }
+}
+```
+
+- what is going on here
+  - `BankStatementCSVParser` declares 2 methods
+  - both methods make `BankTrasaction` objects
+    - ex 2-4 is hwere domain class is declared
+
+#### Consider the following
+
+- domain: use of words and terms that match business problem
+
+### The `BankTransaction` class and what it does
+
+- Ex2-4 : a domain class for a bank transaction
+
+```
+public class BankTransaction{
+
+}
+```
