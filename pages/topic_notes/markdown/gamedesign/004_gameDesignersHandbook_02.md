@@ -52,8 +52,16 @@
 ---
 
 #### Chapter 5: Identify the problem
+- you find the problem you're trying to solve through research and observation.
+- In this chapter: the most common problems you're solving in game design
 
 ##### New Game Problem
+- you have a vision but no game
+  - solution: start with basic mechanics
+  - consider what your goal for the experience is, not just a list of features
+- the first thing you have to think about is what is the **verb** the player is doing in your experience?
+  - In a first person shooter it'd be like **moving** or **shooting
+- Once you have those verbs, how do you get to implementing that?
 
 ##### New Feature Problem
 
