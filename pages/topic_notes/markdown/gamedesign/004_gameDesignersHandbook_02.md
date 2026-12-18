@@ -15,8 +15,39 @@
 ##### The Problem with Ideas
 
 - no one wants an idea person because an idea means more questions / problems to solve (potentially)
+- ideas aren't part of a game until made into mechanics/ systems
+  - they're useless otherwise
+- "cool" ideas can derail a dev team if they have nothing to do with the main experience being worked on.
+  - You can have hundreds of cool little gameplay ideas, but if nothing is cohesive, YOU DO NOT HAVE A GAME
 
 ##### The Probem- Solving Process
+
+- Ideally, the results you get can be repeated by future designers
+- each step to a goal is a problem that needs fixing so gotta be efficient so the workflow is streamlined towards the goal in a way that makes sense
+- the scientific method comes in handy in game design because it's inherently problem solving
+  1. Observe/ question
+  - identify problem
+  - build goals
+  2. build a hypothesis
+  - maximize ideas
+  - design the solution
+  3. test the hyposthesis
+  - prototype the solution
+  - playtest the solution
+  4. analyze the data
+  - analyze playtest results
+  5. draw conclusion
+  - finalize or iterate
+
+- <u>**final game design process**</u>
+  1. identify the problem
+  2. build goals
+  3. maximize ideas
+  4. design the solution
+  5. Prototype the solution
+  6. Playtest the solution
+  7. analyze the solution
+  8. finalize or iterate
 
 ---
 

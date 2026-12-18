@@ -17,7 +17,12 @@ display_page = ""
 
 md_path_04 = "pages/topic_notes/markdown/gamedesign/004_gameDesignersHandbook_02.md"
 cog3 = read_markdown_file(md_path_04)
-display_page = ""
+
+md_path_05 = "pages/topic_notes/markdown/gamedesign/005_gameDesignersHandbook_02-1.md"
+cog4 = read_markdown_file(md_path_05)
+
+md_path_06 = "pages/topic_notes/markdown/gamedesign/006_gameDesignersHandbook_02-2.md"
+cog5 = read_markdown_file(md_path_06)
 
 if st.button("1: Game Designer's Handbook Series- Book 01 Part 1: Definitions"):
     display_page = handbook01
@@ -27,7 +32,11 @@ if st.button("3: Choice of Games 2- Basic Commands to Consider"):
     display_page = cog2
 if st.button("4: Game Designer's Handbook Series- Book 01 Part 2: Process"):
     display_page = cog3
-
+if st.button("5: Game Designer's Handbook Series- Book 01 Part 2: Process (continued)"):
+    display_page = cog4
+if st.button("6: Game Designer's Handbook Series- Book 01 Part 2: Process (continued)"):
+    display_page = cog5
+    
 st.markdown(display_page, unsafe_allow_html=True)
 
 if st.button("Close Notes"):
