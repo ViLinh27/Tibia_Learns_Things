@@ -58,24 +58,28 @@
 ## What you're building
 
 - Music player that shows what's playing on your computer, and has a button to pause and play
+- You have to connect it with your computer via USB cable
 
 ---
 
 ### how it works
 
-- the tray app reads whatever song you're playing on your windows media controls. I tsends the info mentioned above through the USBC cable to the ESP32-C6 board
+- the tray app reads whatever song you're playing on your windows media controls. It sends the info mentioned above through the USBC cable to the ESP32-C6 board
 
 ---
 
 ### what it works with
 
 - anything that shows up in windows media popup: spotify, youtube and other sites in browser.
+- not formatted for mac
 
 ### things needed
 
 - windows 10 or 11 PC
 - chrome/edge
+  - I used edge
 - a 3d printer and aobut 20 g of PLA
+  - currently have no access to 3d printer
 
 ---
 
@@ -179,6 +183,12 @@
 
 ---
 
+## How did mine go?
+
+- Overall pretty straighforward. Nothing went wrong when putting this together
+
+---
+
 ## Extra tinkering options
 
 - slab takes test5 commands over USB
@@ -188,6 +198,13 @@
 3. `rotate`
 4. `speed 4` up to `speed 33`
 5. `style disc`, `style anim`, `style cover`
+
+---
+
+## How did my tinkering go?
+
+- I tried it through the Arduino IDE
+- The UI for this IDE isn't as straightforward compared to Visual Studio Code (in my opinion) so it took a bit of cursory googling to find where the Serial monitor was
 
 ---
 
