@@ -64,12 +64,24 @@
 - Once you have those verbs, how do you get to implementing that?
 
 ##### New Feature Problem
+- Consider: **What problem is the feature trying to solve**
+  - New features will always come up during hte game desing process
+  - ask plenty of questions of course
+- Don't consider the questions about what problem you're solving and features could feel tacked on and shallow
 
 ##### Broken Gameplay Problem
-
-###### 1. Observe Negative Results
-
-###### 2. Identify the Problem
+- something just doesn't work out
+  - usually found through analyzing:
+    - qualitative issues
+      - feeling that something is wrong
+        - like a frustrating puzzle
+    - quantitative issues
+      - data doesn't match expected results
+        - like if no one uses grenades even though devs/designers expected people to 
+###### Research and observe player testing to take results further: 
+  1. Observe Negative Results
+    -
+  2. Identify the Problem
 
 ###### 3. Identify the Cause
 
