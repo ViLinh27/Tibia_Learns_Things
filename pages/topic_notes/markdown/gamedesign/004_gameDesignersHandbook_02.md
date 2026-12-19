@@ -80,7 +80,17 @@
         - like if no one uses grenades even though devs/designers expected people to 
 ###### Research and observe player testing to take results further: 
   1. Observe Negative Results
-    -
+    - qualitative
+      - player had a bag experience
+        - was this common
+        - did this negative experience affect fun or appreication of game?
+    - quantitative
+      - players aren't playing in expected way
+        - would fun increase if players playe din expected way?
+    - people who have to help decide if negative results need to be worked on
+		  - designers
+      - user researchers
+      - directors
   2. Identify the Problem
 
 ###### 3. Identify the Cause
