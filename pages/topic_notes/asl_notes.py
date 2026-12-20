@@ -1,0 +1,25 @@
+import streamlit as st
+#from pathlib import Path
+from functionality import read_markdown_file
+
+st.title("American Sign Language Notes")
+
+st.write("Click on any part of the table of contents below to open up a topic to read about.")
+
+st.header("Table of Contents")
+
+md_path_01 ="pages/topic_notes/markdown/"
+notes01 = read_markdown_file(md_path_01)
+
+display_page = ""
+
+#button links
+if st.button("1: ASL Intro: Basic Introduction"):
+    display_page = notes01
+
+#what makes the markdown show up:
+#st.markdown(notes01, unsafe_allow_html=True)
+st.markdown(display_page, unsafe_allow_html=True)
+
+if st.button("Close Notes"):
+    display_page = ""
