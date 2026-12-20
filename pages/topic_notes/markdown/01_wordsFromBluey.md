@@ -7,5 +7,5 @@ French to English translations for 2 reasons:
 ---
  | Italiano | Dans une phrase/ In a sentence | Francais | English | 
  | -------- | ------------------------------ | -------- | ------- |
- | Va tutto benne Bluey | xx | Tout vas bien Bluey? | Is everything all right Bluey? |
+ | Va tutto bene Bluey | Tout vas bien Bluey? / Is everything all right Bluey? | Tutto, bien | Everything, good/ all right |
  | Notte | xx | Bonne Nuit | Good Night Bluey |
