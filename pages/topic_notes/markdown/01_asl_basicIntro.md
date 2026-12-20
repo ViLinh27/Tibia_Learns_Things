@@ -30,9 +30,35 @@
 - Combination of "name" and "what"
 #### What and what style questions
 ##### What
+- both hands are palms up
+- Shake both hands side to side
+- Eyebrows furrowed to show questioning tone
+- eyebrows are important here
 ##### How do what style questions work
+- Whether it's what, why, when, how (etc), that "what" always goes at the end
 ### Cool
-
+- 
 ### Me Too
 
 ### Intro to Fingerspelling
+#### A
+#### N
+#### H
+#### L
+#### I
+#### D
+---
+## Accessibility
+### Deaf
+- Point to your ear with your dominant hand, then your lips/chin
+- Some start at lips/chin, thene ear
+- Some people slide the hand down/up when signing
+### Hearing
+- With your dominant hand, Point your index to the side and put your index in front of your lips and swirl that hand outward
+- I imagine it's supposed to show that you speak, which is more common in hearing people than deaf people
+  - That's a guess
+### Hard of hearing
+- With your dominant hand, point with your index and middle fingers
+- Use that hand to point down in front of you, then move that hand to do the same on the side.
+### deafblind
+- 
