@@ -8,7 +8,7 @@ st.write("Click on any part of the table of contents below to open up a topic to
 
 st.header("Table of Contents")
 
-md_path_01 ="pages/topic_notes/markdown/01_wordsFromBluey.md"
+md_path_01 ="pages/topic_notes/markdown/italian/01_wordsFromBluey.md"
 notes01 = read_markdown_file(md_path_01)
 
 display_page = ""

@@ -8,14 +8,16 @@ st.write("Click on any part of the table of contents below to open up a topic to
 
 st.header("Table of Contents")
 
-md_path_01 ="pages/topic_notes/markdown/01_aslBasicIntro.md"
-notes01 = read_markdown_file(md_path_01)
+notes01 = read_markdown_file("pages/topic_notes/markdown/asl/01_asl_basicIntro.md")
+notes02 = read_markdown_file("pages/topic_notes/markdown/asl/02_asl_alphabet.md")
 
 display_page = ""
 
 #button links
 if st.button("1: ASL Intro: Basic Introduction"):
     display_page = notes01
+if st.button("2: ASL Alphabet"):
+    display_page = notes02
 
 #what makes the markdown show up:
 #st.markdown(notes01, unsafe_allow_html=True)

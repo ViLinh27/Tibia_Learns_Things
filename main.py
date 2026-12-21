@@ -16,7 +16,9 @@ pages = {
     "Notes":[
         st.Page("pages/topic_notes/electronics_notes.py", title="Electronics Notes"),
         st.Page("pages/topic_notes/game_design_notes.py", title="Game Design Notes"),
-        st.Page("pages/topic_notes/swdesign_notes.py", title="Software Dev Notes")
+        st.Page("pages/topic_notes/swdesign_notes.py", title="Software Dev Notes"),
+        st.Page("pages/topic_notes/asl_notes.py", title="ASL Notes"),
+        st.Page("pages/topic_notes/italian_notes.py", title="Italian Notes")
     ],
     "Projects":[
         st.Page("pages/topic_projects/electronics_projects.py", title="Electronics Projects"),

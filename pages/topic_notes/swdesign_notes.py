@@ -4,10 +4,10 @@ st.title("Sowftware Development Notes")
 
 st.header("Table of Contents")
 
-md_path_01 = "pages/topic_notes/markdown/0001_SWDOReilly1.md"
+md_path_01 = "pages/topic_notes/markdown/swdev/0001_SWDOReilly1.md"
 oreillybook = read_markdown_file(md_path_01)
 
-md_path_02 = "pages/topic_notes/markdown/0002_SWDCSharpPlayersGuide-01.md"
+md_path_02 = "pages/topic_notes/markdown/swdev/0002_SWDCSharpPlayersGuide-01.md"
 csharpbook = read_markdown_file(md_path_02)
 
 display_page = ""
