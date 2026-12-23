@@ -11,7 +11,12 @@ st.header("Electronics")
 st.subheader("1. Engineer4free.com")
 st.markdown("""
  * [Check out the website here](https://www.engineer4free.com)
- * coves topics from calculus to project management           
+ * coves topics from calculus to project management        
+ * [Benchtwin](https://benchtwin.com)
+ * 3d electronics simulator that goes off "build before you buy" model
+ * not vibe coded from the looks of it
+ * shows price of individual parts
+ * can search up parts by model  
 """)
 
 st.subheader("2. Ohmie")
