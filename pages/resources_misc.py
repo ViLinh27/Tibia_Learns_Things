@@ -11,12 +11,7 @@ st.header("Electronics")
 st.subheader("1. Engineer4free.com")
 st.markdown("""
  * [Check out the website here](https://www.engineer4free.com)
- * coves topics from calculus to project management        
- * [Benchtwin](https://benchtwin.com)
- * 3d electronics simulator that goes off "build before you buy" model
- * not vibe coded from the looks of it
- * shows price of individual parts
- * can search up parts by model  
+ * covers topics from calculus to project management        
 """)
 
 st.subheader("2. Ohmie")
@@ -56,6 +51,15 @@ st.markdown("""
     * Looks like a community led effort for the right to repair
     * provides instructions for repair from everything from cars to phones, which is cool.
     * [how to fix phones](https://www.ifixit.com/Device/Phone)
+""")
+
+st.subheader("7. BenchTwin")
+st.markdown("""
+    * [Link here](https://benchtwin.com)
+    * 3d electronics simulator that goes off "build before you buy" model
+    * not vibe coded from the looks of it
+    * shows price of individual parts
+    * can search up parts by model  
 """)
 
 st.divider()
@@ -112,4 +116,27 @@ st.markdown("""
     * Caveat to consider: This was found on an instagram account that had clear AI slop use. This doesn't mean that the resources put out are 
             all vibe coded, but be weary of potential security issues.      
 """)
+st.divider()
+
+st.header("American Sign Language")
+
+st.subheader("1. ASL Bloom")
+st.markdown("""
+    * mobile app
+    * free tier
+        * only 2 lessons per day
+    * beginner friendly
+    * deaf asl speakers
+    * [seems to include web app](https://www.aslbloom.com/)
+""")
+
+st.subheader("2. Lingvano")
+st.markdown("""
+    * mobile app
+    * deaf asl speakers
+    * more in depth according to redditors who have tried this one vs asl bloom
+    * free tier       
+    * [also includes web app](https://www.lingvano.com/asl)
+""")
+
 st.divider()

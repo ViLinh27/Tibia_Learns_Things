@@ -25,6 +25,9 @@ pages = {
         st.Page("pages/topic_projects/game_design_projects.py", title="Game Design Projects"),
         st.Page("pages/topic_projects/swd_projects.py",title="Software Dev Projects")
     ],
+    "Project Reports":[
+        st.Page("pages/topic_projects/projectREports/1_tamagotchi-img-display.py",title="Tamagotchi Image Display")
+    ],
     "Resources":[
         st.Page("pages/resources_books.py",title="Books by Topic"),
         st.Page("pages/resources_ytchannels.py",title="Youtube Channels by Topic"),
