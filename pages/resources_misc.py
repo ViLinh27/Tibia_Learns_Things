@@ -128,6 +128,7 @@ st.markdown("""
     * beginner friendly
     * deaf asl speakers
     * [seems to include web app](https://www.aslbloom.com/)
+    * seems to go more in grammar
 """)
 
 st.subheader("2. Lingvano")
@@ -137,6 +138,22 @@ st.markdown("""
     * more in depth according to redditors who have tried this one vs asl bloom
     * free tier       
     * [also includes web app](https://www.lingvano.com/asl)
+    * curriculum seems to make more sense intuitively compared to ASL bloom
+            * starts with conversational words generally
 """)
 
+st.subheader("3. Handspeak")
+st.markdown("""
+    * [website here](https://www.handspeak.com)
+    * has lessons and dictionary
+    * looks like different levels of sign fluency too
+""")
+
+st.subheader("4. Anyysign ")
+st.markdown("""
+    * also a mobile app
+    * seems to emphasize conversation
+    * includes dictionary and basic conversations on website
+    * [website here](https://anysign.app)
+""")
 st.divider()
