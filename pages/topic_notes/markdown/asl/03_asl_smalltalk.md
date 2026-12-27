@@ -20,7 +20,13 @@
 ### Slow
 - dominant hand brushes your non dominant arm slowly
 ### I understand
-
+- with the dominant hand, flick your index finger up across your thumb (pointing up next to your head)
+- nod while you do this to show that yes you're understanding
 #### I don't understand
 ### I have
+- both hands, touch your chest with finger tips at same time
+- helps to mouth HAVE
 #### I don't have
+- same as HAVE but you're shaking your head instead to show negative context
+- same as HAVE except you're shaking your head and showing a negative expression
+- helps to mouth DON'T HAVE too
