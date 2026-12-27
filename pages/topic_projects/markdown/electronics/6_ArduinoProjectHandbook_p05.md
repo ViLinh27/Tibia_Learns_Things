@@ -84,8 +84,8 @@
   - It looks like during the simulation I can manually set the sensor to wet or dry to mess with what is going into the rest of the parts.
   - I don't expect this first simulation to work because of the differing parts
   - Not sure if the sensor in tinkercad has a potentiometer I can calibrate the plant monitor with.
-
-- - Reference photo 5-6 with the potentiometer on controller thing
+- The hardware in benchtwin matches the project list better because you can search the HL-69 moisture sensors
+- Reference photo 5-6 with the potentiometer on controller thing
   - ![reference photo]()
 
 ### The Sketch
@@ -102,3 +102,7 @@
 - The sensor was not calibrated yet
 
 ### Simulation 01
+
+- Tinkerkad doesn't have the necessary parts for this project (exact models), so I had to switch to Benchtwin.com (where you can search parts by model)
+
+### Simulation 02
