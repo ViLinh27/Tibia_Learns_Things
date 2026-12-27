@@ -36,17 +36,17 @@
 - eyebrows are important here
 ##### How do what style questions work
 - Whether it's what, why, when, how (etc), that "what" always goes at the end
+---
+## Small talk words
 ### Cool
-- 
+- Like you're turning a screw on your cheek
+- With your dominant hand, index and fingers make a turing motion next to your mouth
+- Tend to smile with this one I think since this is a positive word
 ### Me Too
-
-### Intro to Fingerspelling
-#### A
-#### N
-#### H
-#### L
-#### I
-#### D
+- Dominant and, thumb and pinky out
+- thumb points to you
+- you shake hand back and forth a bit
+- Basically saying " I SAME"
 ---
 ## Accessibility
 ### Deaf
@@ -61,4 +61,5 @@
 - With your dominant hand, point with your index and middle fingers
 - Use that hand to point down in front of you, then move that hand to do the same on the side.
 ### deafblind
-- 
+- Sign for DEAF but with extra:
+  - tap near eye (same hand you signed deaf with), with bent middle and index fingers for the BLIND part
