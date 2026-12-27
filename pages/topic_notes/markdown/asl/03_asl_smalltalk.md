@@ -23,6 +23,7 @@
 - with the dominant hand, flick your index finger up across your thumb (pointing up next to your head)
 - nod while you do this to show that yes you're understanding
 #### I don't understand
+- same as I UNDERSTAND except you're shaking your head to show negative context
 ### I have
 - both hands, touch your chest with finger tips at same time
 - helps to mouth HAVE
