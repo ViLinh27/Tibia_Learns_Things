@@ -36,4 +36,6 @@ Ma non era solo una questione di prezzo. L' aragosta non era nemmeno fresca e il
 ## Capitolo 2 La Vendetta Social
 Jerry e Lisa erano ancora molto delusi per la truffa subita al ristorante "La Pergola". Sentivano di aver speso troppo per un pasta di scarsa qualità e volevano trovare un modo per vendicarsi.
 
+(4:38 timestamp in the video)
+
 - From Italian Short Stories Club
