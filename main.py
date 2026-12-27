@@ -26,7 +26,7 @@ pages = {
         st.Page("pages/topic_projects/swd_projects.py",title="Software Dev Projects")
     ],
     "Project Reports":[
-        st.Page("pages/topic_projects/projectREports/1_tamagotchi-img-display.py",title="Tamagotchi Image Display")
+        st.Page("pages/topic_projects/projectReports/1_tamagotchi-img-display.py",title="Tamagotchi Image Display")
     ],
     "Resources":[
         st.Page("pages/resources_books.py",title="Books by Topic"),
