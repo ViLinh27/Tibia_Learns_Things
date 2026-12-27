@@ -36,3 +36,15 @@ st.header("Game Design")
 
 st.subheader("1. Red Indie Games")
 st.write("He has a nifty tutorial on making a text-based adventure game in godot and has provided the code for that on his github. A text based adventure looked like a good way to apply game design principles without worrying about art assets too much.")
+
+st.divider()
+
+st.header("American Sign Language")
+
+st.subheader("1. Deafinitely For All Entertainment ")
+st.write("Deaf-founded founded production company. Has a bunch of shorts that teach some useful signs based on specific situations like emergencies to holidays. ")
+
+st.subheader("2. Sign Language Practice")
+st.write("ASL is their first language so he's CODA, taught at college level, and is certified interpreter at several levels. "
+
+st.subheader("3. ")
