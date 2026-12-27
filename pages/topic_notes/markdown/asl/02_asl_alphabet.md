@@ -12,10 +12,12 @@
 ## ASL finger spelling
 
 ### A
+- Fist except the thumb is out
 
 ### B
 
 ### C
+- Make a "C" shape with hand
 
 ### D
 
@@ -28,12 +30,14 @@
 ### H
 
 ### I
+- Stick only your pinky out
 
 ### J
 
 ### K
 
 ### L
+- Index and thumb out only to form an "L" with your hand
 
 ### M
 
