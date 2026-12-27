@@ -50,7 +50,7 @@
   - thumb and pinky out like the classic phone hand signal
   - That goes towards your face
 #### Look above for HELP sign
-## Emergency
+### Emergency
 - both hands put four fingers closed on thumbs like the letter E
 - Then shake both hands (both Es)
 - this shows urgency
