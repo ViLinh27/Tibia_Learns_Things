@@ -13,7 +13,15 @@
 
 ### How are you
 
-- Both hands have palms up and bend the four ringers upwards
+- combo of HOW and YOU
+
+#### How
+
+- Both hands have palms up and bend the four fingers upwards
+
+### YOU
+
+- point towards person you're talking to
 
 ### Please
 
