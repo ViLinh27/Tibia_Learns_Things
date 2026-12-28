@@ -54,7 +54,7 @@ st.divider()###-------------divider
 st.header("Italian Language Learning")
 
 st.subheader("1. Italian Teacher Valentina")
-st.write("Native Italian teacher that provides everything from cultural insights, to grammar nuances to listening and reading practice. Very thorough").
+st.write("Native Italian teacher that provides everything from cultural insights, to grammar nuances to listening and reading practice. Very thorough")
 
 st.subheader("2. 151eg")
 st.write("Probably better if you have some vocab under your belt since this guy isn't a language teacher. He's a media personality who discusses film and media, but that's my jam when it comes to content so he's good for listening practice. His more recent videos have started to include English captions which is nice.")
