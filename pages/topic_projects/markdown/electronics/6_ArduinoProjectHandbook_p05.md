@@ -100,9 +100,21 @@
 - My code (copied from book)
   - ![my code 01]()
 - The sensor was not calibrated yet
+  - I'm not sure where the serial monitor on the IDE inside benchtwin would be
 
 ### Simulation 01
 
 - Tinkerkad doesn't have the necessary parts for this project (exact models), so I had to switch to Benchtwin.com (where you can search parts by model)
 
 ### Simulation 02
+
+- The light turns on when the soil has low wetness, but the buzzer is always on during simlation no matter soil wetness.
+- almost there but something is probably wrong in the code
+  - couldn't hurt to double check if the buzzer is connected to the other parts correctly though
+- Looks like I did not connect the wires from the buzzer to the controller correctly. I had the black wire go from the ( - ) on the buzzer to the soil moisture sensor instead of the GND on the arduino controller.
+
+### Simulation 03
+
+- Pin 11 is overloaded
+  - It's supplying 200 mA
+  - microcontroller pins are made for 20 mA (40 max)

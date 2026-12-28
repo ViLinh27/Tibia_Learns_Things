@@ -59,8 +59,11 @@ Jerry e Lisa erano ancora molto delusi per la truffa subita al ristorante "La Pe
 
 # Mots/ Words
 
-| Italiano | Francais | English |
-| -------- | -------- | ------- |
-| x        | x        | x       |
+| Italiano | Francais   | English    |
+| -------- | ---------- | ---------- |
+| Giovane  | Jeune      | young      |
+| coppia   | couple     | couple     |
+| appena   | à peine de | as soon as |
+| scoprire | découvrir  | discover   |
 
 ---
