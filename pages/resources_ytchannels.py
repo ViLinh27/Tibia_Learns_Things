@@ -4,7 +4,7 @@ st.title("Youtube Channels to Learn From")
 
 st.write("Here's some youtube channels I've managed to compile for visual learners or for extra supplements to the books. Your call.")
 
-st.divider()###-------------divider
+st.divider()
 
 st.header("Electronics and Coding")
 
@@ -30,14 +30,14 @@ st.write("Looks like he has a decent amount of hardware tutorials. He goes into 
 st.subheader("6. Engineer4Free")
 st.write("It looks very theory focused but the topics range from hardware to the maths behind most engineering courses like calculus and linear algebera. They also have their own website too at engineer4free.com")
 
-st.divider()###-------------divider
+st.divider()
 
 st.header("Game Design")
 
 st.subheader("1. Red Indie Games")
 st.write("He has a nifty tutorial on making a text-based adventure game in godot and has provided the code for that on his github. A text based adventure looked like a good way to apply game design principles without worrying about art assets too much.")
 
-st.divider()##-------------divider
+st.divider()
 
 st.header("American Sign Language")
 
@@ -49,7 +49,7 @@ st.write("ASL is their first language so he's CODA, taught at college level, and
 
 st.subheader("3. ")
 
-st.divider()###-------------divider
+st.divider()
 
 st.header("Italian Language Learning")
 
