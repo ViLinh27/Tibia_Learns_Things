@@ -156,4 +156,18 @@ st.markdown("""
     * includes dictionary and basic conversations on website
     * [website here](https://anysign.app)
 """)
+
+st.subheader("5. deafchildren.org")
+st.markdown("""
+    * Helps families and their deaf children aclimate to ASL to my understanding
+    * has resources to help learn ASL like video stories and classes
+    * [check out their resources](https://deafchildren.org/knowledge-center/asl-resources/sign-language-stories/)
+""")
+
+st.subheader("6. lifeprint.com")
+st.markdown("""
+    * [asl numbers poster](https://www.lifeprint.com/asl101/pages-signs/n/numbers.htm#gsc.tab=0)
+    * [asl learning resources](https://www.lifeprint.com/asl101/pages-layout/resources.htm#gsc.tab=0)
+    * [asl university lessons by levels (to my understanding)](https://www.lifeprint.com/asl101/lessons/lessons.htm#gsc.tab=0)
+""")
 st.divider()
