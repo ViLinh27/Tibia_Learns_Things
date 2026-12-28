@@ -63,7 +63,7 @@ st.subheader("3. Barbascura eXtra")
 st.write("Better for when you have more vocab under your belt but good for some ambitious listening practice. He's a science educator who talks about the natural world a lot. This is his supplementary channel with more random topics to my understanding.")
 
 st.subheader("4. Bluey- Italiano Canale Ufficale")
-st.write("The official channel for the Italian dub of Bluey. Good for more beginner listening practice. This show is generally aimed at children so the vocab will be simpler and easier to pick up."
+st.write("The official channel for the Italian dub of Bluey. Good for more beginner listening practice. This show is generally aimed at children so the vocab will be simpler and easier to pick up.")
 
 st.subheadewr("5. CARTONI MORTI")
 st.write("This italan animator who does silly animated videos that are occasionally educational to my understanding. Good for listening practice that's easier in short bursts since the videos are shorter. ")
