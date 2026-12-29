@@ -118,3 +118,17 @@
 - Pin 11 is overloaded
   - It's supplying 200 mA
   - microcontroller pins are made for 20 mA (40 max)
+
+### SImulation 04
+
+- I retried the simulation with all the code about the buzzer commented out to see why there was still a consistent buzzer noise.
+- think I'm missing something about the Benchtwin UI so I'm going to try to recrate the project
+
+### SImulation 05
+
+- Benchtwin simulation
+- I tried recreating the project from scratch and making sure the code was more accurate tot he book. The light goes off just fine, but the buzzer still needs work.
+
+- I have learned that I can work with lights just fine when it comes to analog outputs. I still need work with sound output
+
+- I am going to go to the next project anyway.
