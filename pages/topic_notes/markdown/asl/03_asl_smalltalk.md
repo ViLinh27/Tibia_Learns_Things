@@ -65,6 +65,11 @@
 - Like KNOW but with extra steps to show negativity
 - Touch your forehead with your dominant hand finger tips then flick your hand to palm out towards whoever you're talking to
 
+### Learning
+
+- non dominant hand is flat palm up
+- dominant hand has finger tips together (like that common italian hand gesture), and presses them on the other hand's palm before moving it up to forehead
+
 ---
 
 ## Emergency signs
