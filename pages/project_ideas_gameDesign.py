@@ -4,7 +4,6 @@ st.title("Game Design Project Ideas")
 st.write("This page is just to catalogue project ideas that I think would be cool to make as games." \
 "I have made games before but learning more game design theory would help me make more effective (in the long term) games.")
 
-st.header("Game design")
 st.subheader("1. Text based adventures using my Madness In a Bottle Story")
 st.write("A text-based games will allow me to think about mechanics like game loops without worrying" \
 "about making art assets too much, and I can still have fun with it because I can use my own stories to add " \
